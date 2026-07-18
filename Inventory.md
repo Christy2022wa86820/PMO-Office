@@ -3,3 +3,4 @@
 
 Laptop - Available
 Desktop - Available
+Printer - Available
